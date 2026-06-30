@@ -1,0 +1,128 @@
+{
+  "admin": {
+    "username": "admin",
+    "password": "LKW-Admin#2026"
+  },
+  "academic_meta": {
+    "institution": "Limkokwing University of Creative Technology",
+    "academic_year": "2025/2026",
+    "semester_label": "Semester 2, 2025/2026",
+    "current_week": 11,
+    "total_weeks": 16,
+    "next_class_code": "MMD201",
+    "next_class_time": "Today at 2:00 PM",
+    "next_class_room": "Room B204, Creative Hub Building"
+  },
+  "courses": [
+    {
+      "code": "MMD201",
+      "name": "Multimedia Design & Digital Arts",
+      "credits": 3,
+      "instructor": "Dr. Razali",
+      "color": "#cc0000"
+    },
+    {
+      "code": "GRD202",
+      "name": "Graphic Design & Visual Communication",
+      "credits": 3,
+      "instructor": "Prof. Lim",
+      "color": "#e53935"
+    },
+    {
+      "code": "FAD203",
+      "name": "Fashion Design & Textile Innovation",
+      "credits": 3,
+      "instructor": "Dr. Nurul",
+      "color": "#06b6d4"
+    },
+    {
+      "code": "ARC204",
+      "name": "Architecture & Interior Design",
+      "credits": 3,
+      "instructor": "Prof. Ahmad",
+      "color": "#10b981"
+    },
+    {
+      "code": "MKT205",
+      "name": "Creative Entrepreneurship & Marketing",
+      "credits": 3,
+      "instructor": "Dr. Chong",
+      "color": "#f59e0b"
+    },
+    {
+      "code": "FLM206",
+      "name": "Film Production & Media Studies",
+      "credits": 3,
+      "instructor": "Prof. Siti",
+      "color": "#7f0000"
+    }
+  ],
+  "students": {
+    "IMMI": {
+      "password": "252008",
+      "fullname": "IBRAHIM SUMAH",
+      "id": "905005653",
+      "major": "declared",
+      "year": "1st Year",
+      "gpa": "3.75",
+      "settings": {
+        "dark_mode": false,
+        "push_notifications": true,
+        "email_notifications": true
+      }
+    },
+    "professor": {
+      "password": "2468",
+      "fullname": "ELIJAH WILSON",
+      "id": "905005185",
+      "major": "declared",
+      "year": "3rd Year",
+      "gpa": "3.95",
+      "settings": {
+        "dark_mode": true,
+        "push_notifications": true,
+        "email_notifications": true
+      }
+    },
+    "sumah": {
+      "password": "LKW@2026",
+      "fullname": "elijah wilson",
+      "id": "LKW-2026-4BB1",
+      "major": "Undeclared",
+      "year": "1st Year",
+      "gpa": "0.00",
+      "settings": {
+        "dark_mode": false,
+        "push_notifications": true,
+        "email_notifications": true
+      }
+    }
+  },
+  "results": {
+    "IMMI": [],
+    "professor": [],
+    "sumah": []
+  },
+  "attendance": {
+    "IMMI": [],
+    "professor": [],
+    "sumah": []
+  },
+  "finance": {
+    "IMMI": {
+      "total_fees": 18000,
+      "paid": 0,
+      "history": []
+    },
+    "professor": {
+      "total_fees": 18000,
+      "paid": 0,
+      "history": []
+    },
+    "sumah": {
+      "total_fees": 18000,
+      "paid": 0,
+      "history": []
+    }
+  }
+}

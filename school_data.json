@@ -1,0 +1,363 @@
+{
+  "students": [
+    {
+      "id": "STU001",
+      "name": "Ibrahim Kabba Sumah",
+      "age": 19,
+      "class": "Class Two",
+      "subjects": [
+        "Math",
+        "English"
+      ],
+      "password": "123456789"
+    },
+    {
+      "id": "STU002",
+      "name": "brahm sumah",
+      "age": 19,
+      "class": "Class One",
+      "subjects": [
+        "Math",
+        "English"
+      ],
+      "password": "123456789"
+    }
+  ],
+  "teachers": [
+    {
+      "username": "teacher1",
+      "password": "teach123"
+    }
+  ],
+  "question_bank": [
+    {
+      "id": "Q001",
+      "subject": "Math",
+      "topic": "Addition",
+      "question": "What is 2 + 3?",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Q002",
+      "subject": "Math",
+      "topic": "Addition",
+      "question": "What is 7 + 8?",
+      "options": {
+        "A": "13",
+        "B": "14",
+        "C": "15",
+        "D": "16"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Q003",
+      "subject": "Math",
+      "topic": "Addition",
+      "question": "What is 10 + 15?",
+      "options": {
+        "A": "20",
+        "B": "22",
+        "C": "25",
+        "D": "27"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Q004",
+      "subject": "Math",
+      "topic": "Addition",
+      "question": "What is 9 + 6?",
+      "options": {
+        "A": "13",
+        "B": "14",
+        "C": "15",
+        "D": "16"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Q005",
+      "subject": "Math",
+      "topic": "Subtraction",
+      "question": "What is 10 - 4?",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "8"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Q006",
+      "subject": "Math",
+      "topic": "Subtraction",
+      "question": "What is 15 - 9?",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Q007",
+      "subject": "Math",
+      "topic": "Subtraction",
+      "question": "What is 20 - 8?",
+      "options": {
+        "A": "10",
+        "B": "11",
+        "C": "12",
+        "D": "13"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Q008",
+      "subject": "Math",
+      "topic": "Subtraction",
+      "question": "What is 9 - 3?",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Q009",
+      "subject": "Math",
+      "topic": "Multiplication",
+      "question": "What is 3 x 4?",
+      "options": {
+        "A": "10",
+        "B": "11",
+        "C": "12",
+        "D": "13"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Q010",
+      "subject": "Math",
+      "topic": "Multiplication",
+      "question": "What is 5 x 6?",
+      "options": {
+        "A": "25",
+        "B": "28",
+        "C": "30",
+        "D": "32"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Q011",
+      "subject": "Math",
+      "topic": "Multiplication",
+      "question": "What is 7 x 2?",
+      "options": {
+        "A": "12",
+        "B": "13",
+        "C": "14",
+        "D": "15"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Q012",
+      "subject": "Math",
+      "topic": "Multiplication",
+      "question": "What is 4 x 4?",
+      "options": {
+        "A": "14",
+        "B": "15",
+        "C": "16",
+        "D": "17"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Q013",
+      "subject": "English",
+      "topic": "Grammar",
+      "question": "Choose the correct sentence:",
+      "options": {
+        "A": "She go to school",
+        "B": "She goes to school",
+        "C": "She going to school",
+        "D": "She gone to school"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Q014",
+      "subject": "English",
+      "topic": "Grammar",
+      "question": "Which word is a noun?",
+      "options": {
+        "A": "Run",
+        "B": "Quickly",
+        "C": "Happy",
+        "D": "Dog"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "Q015",
+      "subject": "English",
+      "topic": "Grammar",
+      "question": "Which word is a verb?",
+      "options": {
+        "A": "Table",
+        "B": "Jump",
+        "C": "Blue",
+        "D": "Slowly"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Q016",
+      "subject": "English",
+      "topic": "Grammar",
+      "question": "Fill in the blank: \"I ___ a student.\"",
+      "options": {
+        "A": "is",
+        "B": "am",
+        "C": "are",
+        "D": "be"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Q017",
+      "subject": "English",
+      "topic": "Vocabulary",
+      "question": "What is the opposite of \"Big\"?",
+      "options": {
+        "A": "Large",
+        "B": "Huge",
+        "C": "Small",
+        "D": "Tall"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Q018",
+      "subject": "English",
+      "topic": "Vocabulary",
+      "question": "What is a synonym for \"Happy\"?",
+      "options": {
+        "A": "Sad",
+        "B": "Joyful",
+        "C": "Angry",
+        "D": "Tired"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Q019",
+      "subject": "English",
+      "topic": "Vocabulary",
+      "question": "What does \"Rapid\" mean?",
+      "options": {
+        "A": "Slow",
+        "B": "Fast",
+        "C": "Quiet",
+        "D": "Loud"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Q020",
+      "subject": "English",
+      "topic": "Vocabulary",
+      "question": "What is the opposite of \"Hot\"?",
+      "options": {
+        "A": "Warm",
+        "B": "Cool",
+        "C": "Cold",
+        "D": "Mild"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "Q021",
+      "subject": "English",
+      "topic": "Spelling",
+      "question": "Which is spelled correctly?",
+      "options": {
+        "A": "Recieve",
+        "B": "Receive",
+        "C": "Receeve",
+        "D": "Receve"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Q022",
+      "subject": "English",
+      "topic": "Spelling",
+      "question": "Which is spelled correctly?",
+      "options": {
+        "A": "Definately",
+        "B": "Definitely",
+        "C": "Definitly",
+        "D": "Difinitely"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Q023",
+      "subject": "English",
+      "topic": "Spelling",
+      "question": "Which is spelled correctly?",
+      "options": {
+        "A": "Becuase",
+        "B": "Because",
+        "C": "Becausse",
+        "D": "Becase"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "Q024",
+      "subject": "English",
+      "topic": "Spelling",
+      "question": "Which is spelled correctly?",
+      "options": {
+        "A": "Seperate",
+        "B": "Separate",
+        "C": "Separete",
+        "D": "Seprate"
+      },
+      "answer": "B"
+    }
+  ],
+  "exams": [
+    {
+      "id": "EX001",
+      "subject": "Math",
+      "topic": "Multiplication",
+      "num_questions": 4,
+      "time_limit_minutes": 10
+    },
+    {
+      "id": "EX002",
+      "subject": "Math",
+      "topic": "Addition",
+      "num_questions": 1,
+      "time_limit_minutes": 10
+    }
+  ],
+  "exam_results": []
+}
